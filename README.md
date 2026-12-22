@@ -1,84 +1,42 @@
-# University Website with Admin Dashboard
+# University Website with Admin Dashboard & Job Portal (Next.js)
 
-Welcome to the **University Website** project, a comprehensive platform designed to facilitate information management for universities. This project features an **admin dashboard** that allows administrators to perform CRUD (Create, Read, Update, Delete) operations on faculties, departments, staff, and programs. Additionally, it includes a **job portal** for students and staff to explore job opportunities.
+[![GitHub stars](https://img.shields.io/github/stars/Sohranikhan/Universty-Next-js-Project?style=social)](https://github.com/Sohranikhan/Universty-Next-js-Project/stargazers) [![GitHub forks](https://img.shields.io/github/forks/Sohranikhan/Universty-Next-js-Project?style=social)](https://github.com/Sohranikhan/Universty-Next-js-Project/network/members)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![Mongoose](https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-![Screenshot_18-5-2025_121457_mcut vercel app](https://github.com/user-attachments/assets/14a624a1-356f-45fe-825b-d744f94d57e6)
+**A complete university platform: public website, admin dashboard and job portal.**
 
+🌐 **Live demo:** [https://mcut.vercel.app](https://mcut.vercel.app)
 
-## Table of Contents
+## 📖 Overview
 
-- [Overview](#overview)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Getting Started](#getting-started)
-- [Installation](#installation)
+A comprehensive **university website built with Next.js, MongoDB (Mongoose), NextAuth and Cloudinary**. The public site presents faculties, departments, staff and programmes, while administrators manage everything from a dashboard with full CRUD operations. A built-in **job portal** lets students and staff explore opportunities.
 
-![screenshot-1747795801012](https://github.com/user-attachments/assets/42a09c65-2e35-4fd3-a5eb-5c482f92e2e5)
+## ✨ Features
 
-- [Usage](#usage)
-- [Folder Structure](#folder-structure)
-- [Contributing](#contributing)
-- [License](#license)
+- Public university site — faculties, departments, staff and programmes
+- Admin dashboard with CRUD for all university content
+- Job portal for students and staff
+- NextAuth authentication + Cloudinary media uploads
+- Rich-text editing (React Quill) and form validation (Zod)
 
-
-![Screenshot_21-5-2025_75029_mcut vercel app](https://github.com/user-attachments/assets/312fb4f8-f856-40ae-bdca-fec7bbe7cd13)
-
-## Overview
-
-The **University Website** serves as a central hub for students, faculty, and staff, providing essential information about university programs, departments, and job opportunities. The **admin dashboard** empowers university administrators to manage the website content efficiently, ensuring that all information is up-to-date and accessible.
-
-## Features
-
-- **Admin Dashboard**: A user-friendly interface for managing university data, including faculties, departments, staff, and programs.
-- **CRUD Operations**: Admins can create, read, update, and delete information about faculties, departments, staff, and programs.
-- **Job Portal**: A dedicated section for posting and managing job opportunities for students and staff.
-- **Responsive Design**: A mobile-friendly layout that provides a seamless experience across all devices.
-- **User Authentication**: Secure login for admin users to access the dashboard and manage content.
-
-## Technologies Used
-
-- **Node.js**: For server-side development and handling requests.
-- **Express.js**: A web framework for building APIs and serving the application.
-- **MongoDB**: A NoSQL database for storing university data.
-- **React.js**: For building a responsive and interactive user interface.
-- **Tailwind CSS**: For styling and creating a visually appealing layout.
-- **DaisyUI**: A component library for Tailwind CSS to enhance UI design.
-
-## Getting Started
-
-To get a local copy up and running, follow these steps:
-
-### Prerequisites
-
-- Node.js and npm installed on your machine.
-- MongoDB installed locally or a MongoDB Atlas account.
-
-### Installation
-
-1. **Clone the repository**:
-
-   ```bash
-   git clone https://github.com/your-username/university-website.git
-
-### Navigate to the project directory:
+## 🚀 Getting Started
 
 ```bash
-cd university-website
-```
-### Install dependencies:
-
-```bash
+git clone https://github.com/Sohranikhan/Universty-Next-js-Project.git
+cd Universty-Next-js-Project
 npm install
-```
-## Set up environment variables:
-
-### Create a .env file in the root directory and add your MongoDB connection string and other required variables:
-
-MONGODB_URI=your-mongodb-connection-string
-PORT=3000
-### Start the development server:
-
-```bash
+# Configure MONGODB_URI, NEXTAUTH_SECRET and Cloudinary keys in .env
 npm run dev
 ```
-The server should be running on http://localhost:3000.
+
+## 🛠️ Tech Stack
+
+Built with **Next.js, React, MongoDB, Mongoose, JavaScript, Tailwind CSS**.
+
+## 🔍 Keywords
+
+university website Next.js admin dashboard, college website with job portal, Next.js MongoDB CMS, NextAuth university site.
+
+---
+
+Built by [Amir Sohail](https://github.com/Sohranikhan) · ⭐ Star this repo if you find it useful! · Explore more projects on [my portfolio](https://github.com/Sohranikhan/Amir-Sohail-Full-Stack-Developer-Portfolio).
